@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "version": 2,
+    "flow": "Classic"
+  },
+  "DESIGN_NAME": "sha256_round",
+  "VERILOG_FILES": "dir::../build/round_cells.v",
+  "SYNTH_ELABORATE_ONLY": true,
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 15,
+  "FP_CORE_UTIL": 46,
+  "PL_TARGET_DENSITY_PCT": 52,
+  "PDN_VPITCH": 48,
+  "PDN_HPITCH": 48,
+  "PDN_VOFFSET": 12,
+  "PDN_HOFFSET": 12,
+  "RT_MAX_LAYER": "met4",
+  "RUN_KLAYOUT_XOR": false,
+  "RUN_LINTER": false,
+  "DRT_THREADS": 2, "RUN_POST_GRT_DESIGN_REPAIR": false,
+  "IO_PIN_ORDER_CFG": "dir::pins.cfg",
+  "GRT_ALLOW_CONGESTION": true
+}
