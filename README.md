@@ -31,7 +31,7 @@ To look at the layout: open `result/sha256_round.gds.gz` in [KLayout](https://ww
 | clock of 15 ns, slow corner (100 °C, 1.60 V) | **not met**, 0.87 ns too late; 14 signals rise too slowly |
 | hold times, at all corners | met |
 
-So it is **not** clean at every corner: when hot and at low voltage this round needs a clock of about 15.9 ns. If you can mend that, show me. The times are the worst of three estimates of the wires. All of it stands in [`result/metrics.json`](result/metrics.json); `python3 tools/report.py` puts it into words. The simulation of the cells knows their logic and not their delays.
+So it is **not** clean at every corner: when hot and at low voltage this round needs a clock of about 15.9 ns. If you can mend that, please show me: open an issue. The times are the worst of three estimates of the wires. All of it stands in [`result/metrics.json`](result/metrics.json); `python3 tools/report.py` puts it into words. The simulation of the cells knows their logic and not their delays.
 
 ## Do it all again
 
